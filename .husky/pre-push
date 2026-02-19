@@ -1,0 +1,11 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+branch=$(git rev-parse --abbrev-ref HEAD)
+
+# Bloquear pushes en master
+if [ "$branch" = "master" ]; then
+  echo "🚫 Push bloqueado: no puedes hacer push directamente a la rama 'master'."
+  echo "👉 Sube tus cambios desde otra rama y crea un Pull Request."
+  exit 1
+fi

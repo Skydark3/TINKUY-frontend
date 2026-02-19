@@ -1,0 +1,29 @@
+@import 'react-loading-skeleton/dist/skeleton.css';
+
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+.react-loading-skeleton {
+  --pseudo-element-display: block !important;
+}
+
+@layer base {
+  html {
+    overflow-x: hidden;
+  }
+
+  /* Aside */
+  ::-webkit-scrollbar {
+    width: 16px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #f1f1f1;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+  }
+}

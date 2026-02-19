@@ -1,0 +1,16 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+# Obtener la rama actual
+branch=$(git rev-parse --abbrev-ref HEAD)
+
+# Bloquear commits en master
+if [ "$branch" = "master" ]; then
+  echo "🚫 No puedes hacer commits directamente en la rama 'master'."
+  echo "👉 Crea una nueva rama y usa un Pull Request."
+  exit 1
+fi
+
+
+echo "Ejecutando Lint y Prettier..."
+npm run lint && npm run format

@@ -1,0 +1,9 @@
+[
+  { "label": "Categories", "key": "categories" },
+  { "label": "Best Sellers", "key": "best-sellers" },
+  { "label": "Cheaper items", "key": "cheap" },
+  { "label": "Expensive items", "key": "expensive" },
+  { "label": "All Items", "key": "all" },
+  { "label": "Contact", "key": "contact" },
+  { "label": "Sell", "key": "sell" }
+]

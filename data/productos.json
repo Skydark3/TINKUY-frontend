@@ -1,0 +1,24 @@
+[
+  {
+    "id": "1",
+    "store": "Alfastore",
+    "name": "Teddy Bear of Alpaca Wool in Black and White",
+    "price": 180.99,
+    "quantity": 1,
+    "color": "Black, White",
+    "size": "Medium",
+    "delivery": "May 10 - 25",
+    "shipping": 20.0,
+    "imageUrl": "https://purelyalpaca.com/cdn/shop/files/12-alpaca-teddy-bears-toys-inct-black-white-662758.jpg?v=1712187305"
+  },
+  {
+    "id": "2",
+    "store": "Craftstore",
+    "name": "Teddy Bear Handmade in Peru",
+    "price": 110.0,
+    "quantity": 1,
+    "delivery": "May 10 - 25",
+    "shipping": 0.0,
+    "imageUrl": "https://alpacatui.com/cdn/shop/files/DSC0092copy_0b26e4e9-f524-42a0-8698-4b3f701f8df2.jpg?v=1712014557&width=1500"
+  }
+]

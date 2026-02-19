@@ -1,0 +1,23 @@
+{
+  "Women": ["Sweaters", "Ponchos", "Hats", "Bags", "Gloves", "Scarves"],
+  "Men": ["Sweaters", "Hats", "Bags", "Gloves", "Scarves"],
+  "Peruvian Decor": [
+    "Pillows",
+    "Figurines and Statues",
+    "Peruvian Retablos",
+    "Masks",
+    "Alpaca Teddies",
+    "Gourds",
+    "Peruvian Dolls",
+    "Wall Decor",
+    "Decorative Statues"
+  ],
+  "Offers": [
+    "Up to 50% Off",
+    "Clearance Sale",
+    "Limited Time Deals",
+    "Bundle Discounts",
+    "Seasonal Offers",
+    "New Arrivals Promo"
+  ]
+}

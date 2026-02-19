@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "carrier": "DHL",
+    "cost": "US $36.00",
+    "delivery": "Jan 15 - 25",
+    "tracking": false
+  },
+  {
+    "id": 2,
+    "carrier": "Standard Shipping",
+    "cost": "US $10.99",
+    "delivery": "Jan 28 - Feb 19",
+    "tracking": false
+  }
+]
